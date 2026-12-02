@@ -1,5 +1,198 @@
 [
  {
+  "id": "einnsyn:jp_01m8w9n7gpefxvyxns4gx7ahjm",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statens kartverk",
+  "title": "Endring i eiendomsopplysninger",
+  "party": "**********",
+  "case": "Underretting om egenregistrering ENEBAKK 3220-115/311",
+  "caseno": "2026/667565",
+  "date": "2026-12-02",
+  "published": "2026-12-02",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--971040238--2026--667565&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--78c91bd1-458b-47c5-b7df-95617cabd19c",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8w9b6wcer388xfzkweqddfh",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statens kartverk",
+  "title": "Endring i eiendomsopplysninger",
+  "party": "**********",
+  "case": "Underretting om egenregistrering ENEBAKK 3220-115/301",
+  "caseno": "2026/666977",
+  "date": "2026-12-02",
+  "published": "2026-12-02",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--971040238--2026--666977&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--c660421f-c01d-444c-91fd-32f8d78b8bc5",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8v2nfpqeqy865a65tevnc24",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "Bakgrunnsinformasjon til møte med HOD 231026",
+  "party": "",
+  "case": "Overføring av nukleær sektor fra Institutt for energiteknikk (IFE) til Norsk nukleær dekommisjonering (NND)",
+  "caseno": "2022/6297",
+  "date": "2026-11-27",
+  "published": "2026-12-02",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--6297--2022&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--38405--45--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sycrz7eryt9ynw4bkgxs0h",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "2026 - Fv. 120 / 155 Tomterveien / Osloveien - Enebakk kommune - Spesialtransport - Prøven Transport AS - Tillatelse fra Akershus fylkeskommune",
+  "party": "Prøven Transport AS",
+  "case": "2026 - Fv. 120 / 155 Tomterveien / Osloveien - Enebakk kommune - Spesialtransport - Prøven Transport AS",
+  "caseno": "2026/14056",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fe8dbee40-876e-4387-b7dd-c2f632ccdcae&jid=https%3A%2F%2Fprod02.elementscloud.no%2F372eeb72-c482-4efc-af56-a2900f46d9f1",
+  "matches": [
+   "Enebakk",
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sybkpaej3s1dwnzyzjwsn2",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Kopi - Enebakk kommune - Byggesak - Gbnr 86/1 - Gapahuk i marka - Dispensasjon og tillatelse til oppføring",
+  "party": "Enebakk kommune",
+  "case": "Enebakk kommune - Byggesak - Gbnr 86/1 - Gapahuk i marka",
+  "caseno": "2026/38779",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F1910fe56-56f8-4f81-9a2f-08760e2626cd&jid=https%3A%2F%2Fprod02.elementscloud.no%2Ffd06c2ff-c7f4-473e-99a6-4015f7ee3f30",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sy8nhce2h94h5sxykacr59",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Kopi - Enebakk kommune - Engangstransport - Ytre Enebakk - Riksgrensen Ørje 136 tonn - Anbefaling av dispensasjonssøknad",
+  "party": "Statens vegvesen",
+  "case": "Enebakk kommune - Ytre Enebakk - Riksgrense Ørje - Engangstransport",
+  "caseno": "2026/13485",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F558685b0-9f84-4735-b607-29910ab2f95f&jid=https%3A%2F%2Fprod02.elementscloud.no%2F96e1e99a-9ae8-410b-a695-cd5ffaef20c3",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sxy2sfefgvwy8j8b2nvsmd",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "2026 - Fv. 120 / 155 Tomterveien / Osloveien - Enebakk kommune - Spesialtransport - Prøven Transport AS - Søknad",
+  "party": "Prøven Transport AS",
+  "case": "2026 - Fv. 120 / 155 Tomterveien / Osloveien - Enebakk kommune - Spesialtransport - Prøven Transport AS",
+  "caseno": "2026/14056",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fe8dbee40-876e-4387-b7dd-c2f632ccdcae&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fb19aaf7e-d397-430c-94ae-e6b5bc1aaa3a",
+  "matches": [
+   "Enebakk",
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sxx19xe6fs72b85qpvfzns",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Enebakk kommune - Uttalelse til varsel om oppstart av detaljregulering for Flateby avløpsrenseanlegg",
+  "party": "HRP AS",
+  "case": "Enebakk kommune - Flateby avløpsrenseanlegg - Tillatelse etter forurensingsloven til utslipp av kommunalt avløpsvann - Høring",
+  "caseno": "2025/15881",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F80a14a3c-7b55-42c4-bdde-f28aef6b74b4&jid=https%3A%2F%2Fprod02.elementscloud.no%2F3ddd725a-3cad-440f-bc92-4932de216399",
+  "matches": [
+   "Enebakk",
+   "Flateby"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sxt0w6e95vryq41ghtk00a",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Rapportering - Prosjektmidler til trafikksikkerhetstiltak 2026 - Enebakk kommune - Refnr 98P-SVF",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Strategisk trafikksikkerhetsarbeid i kommunene - Prosjektmidler 2026",
+  "caseno": "2025/39904",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fbb44eba3-99e0-473f-b912-7e3ec4a1a73c&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fe17be770-47cf-4d5c-a418-aebe4c2c084e",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sxgzb8emvr3k2j3ad3fqp4",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Erstatningskrav - Lysmast - Fv. 120 Nedre Rælingsvei - Rælingen kommune - 200226 - Kjent skadevolder - Erkjenner ansvar",
+  "party": "IF SKADEFORSIKRING NUF",
+  "case": "Erstatningskrav - Lysmast - Fv. 120 Nedre Rælingsvei - Rælingen kommune - 200226 - Kjent skadevolder",
+  "caseno": "2026/41392",
+  "date": "2026-11-27",
+  "published": "2026-12-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F705a96c8-7c22-42df-b4ca-65f8ac803b4a&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fb2035c83-e603-4c4b-8b72-ebbbef03852d",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
   "id": "einnsyn:jp_01m8r4wv04esjrs9zf8jf81nqm",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -152,6 +345,44 @@
    "Enebakk"
   ],
   "first_seen": "2026-11-30"
+ },
+ {
+  "id": "einnsyn:jp_01m8sytmd2evqtrgy1bfb52dr5",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Sivilombudet",
+  "title": "Internt notat",
+  "party": "",
+  "case": "Oppfølging av brannsikkerhet - Langhus gård senter - Hilda Langhus vei 5 - Follo Brannvesen IKS - Nordre Follo Kommune - Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "caseno": "2026/7519",
+  "date": "2026-11-25",
+  "published": "2026-12-01",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Feinnsyn.sivilombudet.no%2Fe9745439-4706-48e6-bb9f-47b68be33b8b&jid=https%3A%2F%2Feinnsyn.sivilombudet.no%2Fd2d9bc28-397f-4c1f-8b24-d53634594051",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m8sy4q7reh2vffrmksys3hbt",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Sivilombudet",
+  "title": "Svar på klage i sak om brannsikkerhet",
+  "party": "##### ####_",
+  "case": "Oppfølging av brannsikkerhet - Langhus gård senter - Hilda Langhus vei 5 - Follo Brannvesen IKS - Nordre Follo Kommune - Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "caseno": "2026/7519",
+  "date": "2026-11-25",
+  "published": "2026-12-01",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Feinnsyn.sivilombudet.no%2Fe9745439-4706-48e6-bb9f-47b68be33b8b&jid=https%3A%2F%2Feinnsyn.sivilombudet.no%2Ff4a5a2fa-2358-4943-b8fb-31a59c72097e",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-02"
  },
  {
   "id": "einnsyn:jp_01m8qcrft3ej4rtxn4brqbew78",
@@ -551,6 +782,25 @@
    "Enebakk"
   ],
   "first_seen": "2026-11-30"
+ },
+ {
+  "id": "einnsyn:jp_01m8wc8jp1enka2w6601e2pag4",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Norges vassdrags- og energidirektorat",
+  "title": "Offentlig ettersyn - Detaljreguleringsplan for Sagstua – Ytre Enebakk sentrum - Enebakk kommune",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Detaljregulering - Sagstua, Ytre Enebakk sentrum - Planid. 20250002 -  Enebakk kommune, Akershus",
+  "caseno": "2025/8606",
+  "date": "2026-11-24",
+  "published": "2026-12-02",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--970205039--8606--2025&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--970205039--2025--8606--3--2026",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-02"
  },
  {
   "id": "einnsyn:jp_01m8qdqr51etvrpkcvaaz3hgwv",
@@ -14357,5 +14607,24 @@
    "nasjonalparksenter"
   ],
   "first_seen": "2026-11-25"
+ },
+ {
+  "id": "einnsyn:jp_01m8vd6gnmejzv2jd800aky5jd",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Nasjonal kommunikasjonsmyndighet",
+  "title": "Forespørsel vedrørende frekvenssøknad til St Olav Hospital",
+  "party": "LYD OG TELESYSTEMER AS",
+  "case": "St. Olavs Hospital - PMR-nett - Østmarka",
+  "caseno": "2026/9231",
+  "date": "2026-08-12",
+  "published": "2026-12-02",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974446871--9231--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--974446871--2026--9231--1--2026",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-02"
  }
 ]
