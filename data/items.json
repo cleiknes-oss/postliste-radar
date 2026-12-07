@@ -1,5 +1,43 @@
 [
  {
+  "id": "einnsyn:jp_01m97etzzqejcs256nz7d3tkqt",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Mattilsynet",
+  "title": "Dokumentkontroll - Importmelding 2026/53870 - Gummy Mix fra USA - Etterlyser tilbakemelding",
+  "party": "CACAS AS",
+  "case": "CACAS AS AVD YTRE ENEBAKK - Import av næringsmidler",
+  "caseno": "2026/53870",
+  "date": "2026-12-02",
+  "published": "2026-12-07",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fd3074572-a88e-41fe-a9ec-103bbc9c4037&jid=https%3A%2F%2Fprod02.elementscloud.no%2F44a6b6e8-f73b-45e8-b6a9-51dcd6ebf5a4",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m96tjnpvesx92fw5949qtg3a",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Purring - opprettholder kravet - erstatningskrav - påkjørt rekkverk – fv. 120 - Skjelfossveien v/Ringvoll - Indre Østfold kommune - skadedato 22.11.2025 - kjent skadevolder",
+  "party": "GJENSIDIGE FORSIKRING ASA",
+  "case": "Erstatningskrav - påkjørt rekkverk – fv. 120 Skjelfossveien v/Ringvoll - Indre Østfold kommune - skadedato 22.11.2025 - kjent skadevolder",
+  "caseno": "2026/7041",
+  "date": "2026-12-02",
+  "published": "2026-12-06",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Ffe55b73a-7450-4e13-bcf9-9446a601cbf2&jid=https%3A%2F%2Fprod02.elementscloud.no%2F2c1f2563-1971-4e36-a3ba-17404fb659c4",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
   "id": "einnsyn:jp_01m9074z9eerpazby8ezsc0mr8",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -55,6 +93,25 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-02"
+ },
+ {
+  "id": "einnsyn:jp_01m96t3fprenna89sez60qx37j",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Arbeidstilsynet",
+  "title": "Behov for faglig dialog – alternativt konsept for ren og uren sone i Follo Brannvesen IKS",
+  "party": "Follo Brannvesen IKS",
+  "case": "Behov for faglig dialog – alternativt konsept for ren og uren sone i Follo Brannvesen IKS - veiledning byggesak",
+  "caseno": "2026/95187",
+  "date": "2026-12-01",
+  "published": "2026-12-06",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Finnsyn.arbeidstilsynet.no%2F44a8e0d9-b361-4ecb-93fb-2489f394285e&jid=https%3A%2F%2Finnsyn.arbeidstilsynet.no%2Fdf80de15-b85e-4d5f-9c5a-ebe9c1b9cde8",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-07"
  },
  {
   "id": "einnsyn:jp_01m90h9p92e84tnkzevs97tsc9",
@@ -264,6 +321,25 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-04"
+ },
+ {
+  "id": "einnsyn:jp_01m96w92c6e0rspc9sksgx5e72",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Miljødirektoratet",
+  "title": "Oppfølging - samarbeidsmøte",
+  "party": "GULEN KOMMUNE",
+  "case": "Wergeland Halsvik AS - Stangeneset industrideponi for radioaktivt avfall - Gulen kommune - 2025–2029 (sak 2022/3624 i Mdir 13-24)",
+  "caseno": "2025/2667",
+  "date": "2026-11-30",
+  "published": "2026-12-06",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F51a546b7-e207-4c4c-a14b-142f46e07880&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fdcbc5f32-c498-400d-8e52-f94a66e2b993",
+  "matches": [
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-07"
  },
  {
   "id": "einnsyn:jp_01m90a6b2gewav7xjwhxscbkg6",
@@ -1621,6 +1697,83 @@
   "first_seen": "2026-11-27"
  },
  {
+  "id": "einnsyn:jp_01m979kfq6eb2tb3077s50kc01",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Uttalelse - dispensasjon - Markaloven - Enebakk 86/1 - Måsan - oppføring av gapahuk - kopi",
+  "party": "AKERSHUS FYLKESKOMMUNE",
+  "case": "Dispensasjon - Markaloven - Enebakk 86/1 - Måsan - oppføring av gapahuk",
+  "caseno": "2026/49720",
+  "date": "2026-11-23",
+  "published": "2026-12-07",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fd08966a9-74b5-4a73-8b71-913e91e35dea&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fb81d0369-5a01-4a6e-b381-2b3f153e2f2f",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m978xhhpet0s0ewmm005wqx9",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Vedtak - tillatelse - dispensasjon - Enebakk 5/20 - Gjeddevannsveien 252 - oppføring av ny fritidsbolig",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Dispensasjon - Enebakk 5/20 - Gjeddevannsveien 252 - oppføring av ny fritidsbolig",
+  "caseno": "2026/37016",
+  "date": "2026-11-23",
+  "published": "2026-12-07",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F33dd44e6-9f36-42f5-99d7-e030c8ccf285&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F3a23da61-449e-4163-99f9-ae9432fa4816",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m972cbdcex0v6nhadgc8dee9",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Varsel om utsatt saksbehandlingstid - utslipp av avløpsvann fra Ytre Enebakk og Flateby tettbebyggelse - avløp - Enebakk kommune - utslippstillatelse",
+  "party": "MILJØDIREKTORATET",
+  "case": "Avløp - Enebakk kommune - utslippstillatelse",
+  "caseno": "2023/46819",
+  "date": "2026-11-23",
+  "published": "2026-12-07",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--46819--2023&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F4fbeb9e1-fc21-4252-a1ad-344ae6568f61",
+  "matches": [
+   "Enebakk",
+   "Flateby"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m96xwawsekxt3y0287zksma2",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Til klagebehandling - spesialisthelsetjeneste - behandling - St. Olavs Hospital - Østmarka - ***** ***** ***** ***** *****",
+  "party": "####_",
+  "case": "Spesialisthelsetjeneste - behandling - St. Olavs Hospital - Østmarka - ***** ***** ***** ***** *****",
+  "caseno": "2026/15628",
+  "date": "2026-11-23",
+  "published": "2026-12-07",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F08a93ebd-df71-4b9d-9dca-2dd8fca8f834&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F0b23097d-3b97-4f44-ab5e-dedaf15e754b",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
   "id": "einnsyn:jp_01m8s8y42cez1a6gwy1nhez5nk",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -1943,6 +2096,82 @@
    "Enebakk"
   ],
   "first_seen": "2026-11-25"
+ },
+ {
+  "id": "einnsyn:jp_01m96vtp7ye3msxdfdwrf77ah0",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Utkast til samarbeidsavtale - Besøkssenter Forollhogna nasjonalpark og nasjonalparkstyret for Forollhogna",
+  "party": "Beøkssenter Forollhogna nasjonalpark",
+  "case": "Nasjonalparkstyret for Forollhogna - Besøkssenter Forollhogna nasjonalpark",
+  "caseno": "2026/13634",
+  "date": "2026-11-22",
+  "published": "2026-12-06",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F4420ebb8-24cc-41d4-8d43-da56579b50c2&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F40b77dc7-8527-4aa4-940c-d6a09bc162c3",
+  "matches": [
+   "besøkssenter+nasjonalpark"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m96v9kadeq3rhwm5a605z6mw",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Børgefjell nasjonalpark - tjenestekjøpsavtale 2026 – kartlegging av taigasædgås - Lierne Nasjonalparksenter IKS",
+  "party": "##### ##### ####_; ##### ##### ####_",
+  "case": "Børgefjell nasjonalpark og austre Tiplingan lvo - tiltaksmidler - restaureringsmidler og SNO-ressurser for 2026",
+  "caseno": "2025/14342",
+  "date": "2026-11-22",
+  "published": "2026-12-06",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974764350--14342--2025&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F8fe31a07-7b62-47ce-b861-0247ed81b3f4",
+  "matches": [
+   "nasjonalparksenter"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m96tp7kme2ttkc62j94wjn2k",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Samarbeidsavtale - Besøkssenter Forollhogna nasjonalpark og nasjonalparkstyret for Forollhogna - godkjent",
+  "party": "Beøkssenter Forollhogna nasjonalpark",
+  "case": "Nasjonalparkstyret for Forollhogna - Besøkssenter Forollhogna nasjonalpark",
+  "caseno": "2026/13634",
+  "date": "2026-11-22",
+  "published": "2026-12-06",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F4420ebb8-24cc-41d4-8d43-da56579b50c2&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Ff2796cb1-481d-4a8c-babe-9f9cf4510abe",
+  "matches": [
+   "besøkssenter+nasjonalpark"
+  ],
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "einnsyn:jp_01m96skyt1e3zrsv9qrkdks5b7",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Signert: Børgefjell nasjonalpark - tjenestekjøpsavtale 2026 – kartlegging av taigasædgås - Lierne Nasjonalparksenter IKS",
+  "party": "##### ##### ####_; ##### ##### ####_",
+  "case": "Børgefjell nasjonalpark og austre Tiplingan lvo - tiltaksmidler - restaureringsmidler og SNO-ressurser for 2026",
+  "caseno": "2025/14342",
+  "date": "2026-11-22",
+  "published": "2026-12-06",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974764350--14342--2025&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F08c33fb3-0545-4f62-b977-a03274d9cf0b",
+  "matches": [
+   "nasjonalparksenter"
+  ],
+  "first_seen": "2026-12-07"
  },
  {
   "id": "einnsyn:jp_01m8nqtgx2evftmn15xqn98xze",
