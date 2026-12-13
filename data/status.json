@@ -1,10 +1,10 @@
 {
- "run": "2026-12-12T16:38+01:00",
+ "run": "2026-12-13T15:30+01:00",
  "sources": [
   {
    "source": "eInnsyn",
    "ok": true,
-   "items": 479,
+   "items": 456,
    "notes": [],
    "seconds": 53
   },
@@ -13,7 +13,7 @@
    "ok": true,
    "items": 0,
    "notes": [],
-   "seconds": 8
+   "seconds": 6
   }
  ]
 }
