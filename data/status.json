@@ -1,19 +1,19 @@
 {
- "run": "2026-12-13T15:30+01:00",
+ "run": "2026-12-14T16:45+01:00",
  "sources": [
   {
    "source": "eInnsyn",
    "ok": true,
-   "items": 456,
+   "items": 459,
    "notes": [],
-   "seconds": 53
+   "seconds": 60
   },
   {
    "source": "Stortinget",
    "ok": true,
    "items": 0,
    "notes": [],
-   "seconds": 6
+   "seconds": 9
   }
  ]
 }
