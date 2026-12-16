@@ -1,5 +1,177 @@
 [
  {
+  "id": "einnsyn:jp_01m9z9kwmbezztg2jsfpsph6f6",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "NND - bakgrunnsinformasjon til fagdialogmøte 091226",
+  "party": "",
+  "case": "Norsk nukleær dekommisjonering (NND) - styringsdialog og budsjett 2026",
+  "caseno": "2025/7657",
+  "date": "2026-12-11",
+  "published": "2026-12-16",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--7657--2025&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--45324--88--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9z9kbrnejfs6h6p0sdxs67k",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "Orientering om konsesjon til NND for kombinert lager og deponi for lav- og mellomaktivt radioaktivt avfall (KLDRA) - kopi av brev - rettelse",
+  "party": "Helse- og Omsorgsdepartementet; Seksjon for budsjett, styring og nukleær opprydding",
+  "case": "Overføring av nukleær sektor fra Institutt for energiteknikk (IFE) til Norsk nukleær dekommisjonering (NND)",
+  "caseno": "2022/6297",
+  "date": "2026-12-11",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--6297--2022&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--47197--47--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering",
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9yxt4mtee59wk1r3v8xwexp",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statens kartverk",
+  "title": "Tinglysing knr 3220 Enebakk kommune gnr 2 bnr 112 og 113 - Førstegangsretur av ikke tinglyst dokument",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Tinglysing knr 3220 Enebakk kommune gnr 2 bnr 112 og 113",
+  "caseno": "2026/43244",
+  "date": "2026-12-11",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--971040238--43244--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--971040238--2026--43244--1--2026",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9yxsvsjepbadk7qbyr9tf15",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statens kartverk",
+  "title": "Tinglysing knr 3220 Enebakk kommune gnr 91 bnr 587 og 618 - Førstegangsretur av ikke tinglyst dokument",
+  "party": "*",
+  "case": "Tinglysing knr 3220 Enebakk kommune gnr 91 bnr 587 og 618",
+  "caseno": "2026/43202",
+  "date": "2026-12-11",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--971040238--43202--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--971040238--2026--43202--1--2026",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xzwwf8ew5rkswmf259ggky",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Lillestrøm kommune - Fv. 120 - Gjerdrumsveien 42 - Anmodning om ny vurdering av trafikksikkerheten",
+  "party": "##### ####_",
+  "case": "Lillestrøm kommune - Gjerdrumsveien 42 - Anmodning om etablering av gangfelt",
+  "caseno": "2026/42223",
+  "date": "2026-12-11",
+  "published": "2026-12-15",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fb0bccc46-0d9b-4960-97c5-ce2e39d57e22&jid=https%3A%2F%2Fprod02.elementscloud.no%2F33b9612d-cf9a-4adf-854e-aee4eccb01bb",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xzsq0fej1tt7asfds86zfh",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Enebakk kommune - Uttalelse til søknad om dispensasjon for nytt VA-anlegg - Gbnr 126/1 - Vangenveien 339",
+  "party": "Enebakk kommune",
+  "case": "Enebakk kommune - Byggesak - Gbnr 126/1 - Vangenveien 339 - Nytt utvendig anlegg for vann og avløp i marka",
+  "caseno": "2026/41876",
+  "date": "2026-12-11",
+  "published": "2026-12-15",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F7c8ae674-531d-4681-a209-8125846b7881&jid=https%3A%2F%2Fprod02.elementscloud.no%2F4f54b7f6-e5c0-4f9f-9e87-79e121d3c5ca",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xzp49ce3ctzw9qmertqqqs",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Svar på henvendelse angående gangfelt og gang- og sykkelveg - Lillestrøm kommune - Gjerdrumsveien 42 - Fv. 120",
+  "party": "##### ####_",
+  "case": "Lillestrøm kommune - Gjerdrumsveien 42 - Anmodning om etablering av gangfelt",
+  "caseno": "2026/42223",
+  "date": "2026-12-11",
+  "published": "2026-12-15",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fb0bccc46-0d9b-4960-97c5-ce2e39d57e22&jid=https%3A%2F%2Fprod02.elementscloud.no%2F06fa674a-4857-4367-a313-3ee33b47244a",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xzerebeqeb3t5tyrzdbjjt",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Anmodning om sluttutbetaling - Spillemidler 3387 - Bjerkeskogen o-kart",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Enebakk kommune - Spillemidler 3387 - Bjerkeskogen o-kart",
+  "caseno": "2026/11124",
+  "date": "2026-12-11",
+  "published": "2026-12-15",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F3489fff8-f97c-40fe-803c-f6f8cb8a4173&jid=https%3A%2F%2Fprod02.elementscloud.no%2F7cbbcbdf-137b-4345-b1e6-be9938e52b61",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xz8xeje41rg7rj6vmkp0g3",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Uttalelse til høring - Våler kommune - detaljregulering - fv. 120 x fv. 115 - kryssombygging Rødsund",
+  "party": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+  "case": "Våler kommune - detaljregulering - fv. 120 x fv. 115 - kryssombygging Rødsund",
+  "caseno": "2024/20375",
+  "date": "2026-12-11",
+  "published": "2026-12-15",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fad3c6931-389a-4a05-a9c6-3215f2abb5fc&jid=https%3A%2F%2Fprod02.elementscloud.no%2F0286ba2c-ff71-47f9-bcf9-05a008b84b5c",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "einnsyn:jp_01m9ternwne9vbbq7qdq6mz4dk",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -17,6 +189,25 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-14"
+ },
+ {
+  "id": "einnsyn:jp_01m9yv9b0jefgs7266sk4h53xn",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Eiendoms- og byfornyelsesetaten",
+  "title": "Skogeiendom Oslo  Østmarka (30-008226)",
+  "party": "Tegneby & Grønnerød Landbruksmegling AS; Kjøp- og salgsseksjonen",
+  "case": "Gnr./bnr. 113/1 og 105/379 - Kjøpssak",
+  "caseno": "2026/960",
+  "date": "2026-12-10",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.874780782.no%2F759eb6cf-24bf-4e2d-bff0-f841216b2ea4&jid=http%3A%2F%2Fjournalpost.874780782.no%2F0d6a4ebb-be42-4576-954a-c1cc8eeccd68",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-16"
  },
  {
   "id": "einnsyn:jp_01m9vdc6d3eker6wvzbs44ymvw",
@@ -94,6 +285,82 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-14"
+ },
+ {
+  "id": "einnsyn:jp_01m9y08zcvehp9svrc3r45n0em",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Miljødirektoratet",
+  "title": "Søknad om fjellrevskinn til formidling",
+  "party": "Hardangervidda Nasjonalparksenter",
+  "case": "Søknad om fjellrevskinn til formidling",
+  "caseno": "2026/9917",
+  "date": "2026-12-09",
+  "published": "2026-12-15",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fa570bb9f-cec0-4c44-90c0-961cf7495ba4&jid=https%3A%2F%2Fprod02.elementscloud.no%2F20c1ae3a-e5bf-4084-b06d-81bb7cf1445f",
+  "matches": [
+   "nasjonalparksenter"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xzvcx7e9kad5q46ryq476k",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for samfunnssikkerhet og beredskap",
+  "title": "Feilmelding ved pålogging - kursbevis",
+  "party": "Follo Brannvesen IKS",
+  "case": "Brann- og redningsskolen - generelle henvendelser - 2026",
+  "caseno": "2026/20",
+  "date": "2026-12-09",
+  "published": "2026-12-15",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod01.elementscloud.no%2Fce80a651-9e42-4ae3-8b19-0a719556ca4a&jid=https%3A%2F%2Fprod01.elementscloud.no%2Fb0bf0a4f-54b0-4b06-9176-6154376650f7",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xzr8pbeqk8q8tn3nd4y0gt",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Utdanningsdirektoratet",
+  "title": "Avvikling av tilskuddsordning - tilskudd til tiltak for å styrke språkutviklingen blant minoritetsspråklige barn i barnehage, kap. 231 post 63",
+  "party": "Enebakk kommune",
+  "case": "Tiltak for å styrke språkutviklingen blant minoritetsspråklige barn i barnehage - Enebakk kommune",
+  "caseno": "2024/3309",
+  "date": "2026-12-09",
+  "published": "2026-12-15",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F23c00812-cd6c-445a-abd9-900ffba9efbd&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fcee7efe7-7533-4f71-8928-5656cd3426a6",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xz1nb8e2zbp38s8ph7vnj4",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for samfunnssikkerhet og beredskap",
+  "title": "Melding om hendelse ved bruk av eksplosiver – Holtbråtveien - 3220 Enebakk - 07.12.2026 (Altinn: 2c06c8b62e28)",
+  "party": "*****",
+  "case": "Hendelse ved bruk av eksplosiver – ***** - ***** ***** - 07.12.2026 (Altinn: 2c06c8b62e28)",
+  "caseno": "2026/17636",
+  "date": "2026-12-09",
+  "published": "2026-12-15",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod01.elementscloud.no%2F765dc6a8-1d86-4289-9f78-2ca573170f12&jid=https%3A%2F%2Fprod01.elementscloud.no%2Fab3f0e2d-afb1-4595-aa34-53208abf9d2a",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
  },
  {
   "id": "einnsyn:jp_01m9vde2m9exhsg56dr0wkvjx2",
@@ -1635,6 +1902,85 @@
    "Øyeren"
   ],
   "first_seen": "2026-12-08"
+ },
+ {
+  "id": "einnsyn:jp_01m9yg9b5wedsrd7vnfqmv2r5w",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Info om oppstart - Østmarka nasjonalpark - Oslo - Enebakk - motorferdsel - vedlikehold av høyspenningstrasé - 2026 - Glitre Nett / Skogskraft AS",
+  "party": "Skogskraft AS",
+  "case": "Østmarka nasjonalpark - Oslo - Enebakk - motorferdsel - vedlikehold av høyspenningstrasé - 2026 - Glitre Nett / Skogskraft AS",
+  "caseno": "2026/42984",
+  "date": "2026-12-02",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F13229236-f2a5-470b-bfa1-3da651a4c5e6&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fe032eca0-ec85-413e-8e5b-3ef6fd99b85b",
+  "matches": [
+   "Enebakk",
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9yf98saecha3p6h0hcw1ggf",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Spørsmål angående dronebruk - spesielt over Gaupesteinmarka naturreservat - mellom Ski og Ytre Enebakk - dronekorridorer over flere verneområder",
+  "party": "Enebakk Avis",
+  "case": "Dronekorridorer over flere verneområder - Nordre Follo - Vestby - strekninger Ski - Ytre Enebakk - Spydeberg - Ås - Tomter - Aviant AS / NORDIC UNMANNED AS",
+  "caseno": "2026/24976",
+  "date": "2026-12-02",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F06383fd2-ba5b-4823-bb5e-331fab724f6d&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F981fc5d0-63c5-40fe-8c25-ea3212a43ad6",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9yanbnjena91h21cgytzq5c",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Ytterlige opplysninger om utslipp til overvann - mellomlagring av fraksjoner - Romerike avfallsforedling - ROAF Miljøpark - utslipp fra avfallsanlegg - 12/40 med flere - Lillestrøm",
+  "party": "Romerike avfallsforedling IKS - ROAF",
+  "case": "Romerike avfallsforedling - ROAF Miljøpark - utslipp fra avfallsanlegg - 12/40 med flere - Lillestrøm",
+  "caseno": "2019/22313",
+  "date": "2026-12-02",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--22313--2019&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fb774ec06-3c36-4527-9d8f-bc6f69066581",
+  "matches": [
+   "ROAF",
+   "Romerike avfallsforedling"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "einnsyn:jp_01m9xyzvese2q94eq2knjzcdmx",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Vestfold og Telemark",
+  "title": "Godkjenning - kommunal garanti - Tinn - Hardangervidda Nasjonalparksenter - utbygging",
+  "party": "Tinn kommune",
+  "case": "Kommunal garanti - Tinn - Hardangervidda Nasjonalparksenter - utbygging",
+  "caseno": "2026/15310",
+  "date": "2026-12-02",
+  "published": "2026-12-15",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F4b62f6cf-60ba-4008-88c8-ef7014e3e1df&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F18adbe57-4c15-43dc-bffd-d0f70a6b2126",
+  "matches": [
+   "nasjonalparksenter"
+  ],
+  "first_seen": "2026-12-16"
  },
  {
   "id": "einnsyn:jp_01m9gzd3c5e22awdbyj7qh8ew2",
