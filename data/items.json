@@ -1,5 +1,119 @@
 [
  {
+  "id": "einnsyn:jp_01ma0jr48ae0ytx0h0y1z3n8kf",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "R5-033 - Rekkverk - Fv. 120 - Sogna, Nannestad kommune - 28.01.2026 - Ukjent skadevolder",
+  "party": "MESTA AS",
+  "case": "Erstatningskrav - Rekkverk – Fv. 120 Sogna - Nannestad kommune – 28.01.2026 - Ukjent skadevolder",
+  "caseno": "2026/42511",
+  "date": "2026-12-14",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F6853a46f-3a8b-459d-ac1f-7c34fb798dcc&jid=https%3A%2F%2Fprod02.elementscloud.no%2F0a70b356-9762-4012-9f6e-2b980291c8ed",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0jnnbxerctx3k9nkbh96pv",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "R5-026 - Skilt - Fv. 120 - Maura, Nannestad kommune - 16.02.2026 - Ukjent skadevolder",
+  "party": "MESTA AS",
+  "case": "Erstatningskrav - Skilt – Fv. 120 Maura - Nannestad kommune – 16.02.2026 - Ukjent skadevolder",
+  "caseno": "2026/42607",
+  "date": "2026-12-14",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fc90ebf6b-5612-4fca-833b-c542bf788378&jid=https%3A%2F%2Fprod02.elementscloud.no%2F3586f018-930d-4e07-ac17-44048bb94e8e",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0jbt8qes79wj9j5xa3r79a",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Kopi - Enebakk kommune - Byggesak - Gbnr 126/1 - Vangenveien 339 - Nytt utvendig anlegg for vann og avløp i marka - Uttalelse",
+  "party": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+  "case": "Enebakk kommune - Byggesak - Gbnr 126/1 - Vangenveien 339 - Nytt utvendig anlegg for vann og avløp i marka",
+  "caseno": "2026/41876",
+  "date": "2026-12-14",
+  "published": "2026-12-16",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F7c8ae674-531d-4681-a209-8125846b7881&jid=https%3A%2F%2Fprod02.elementscloud.no%2F4d4eaa62-d2fc-48f5-b6e0-024f3674a501",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0j19x2e3xstywppmmdct01",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Svar - søknad om avkjøring og dispensasjon fra byggegrense",
+  "party": "Elvia as",
+  "case": "Avkjørsel - fv. 120 - gbnr. 18/2 og 18/7 - Hobølveien - Middagsåsen transformatorstasjon - Våler kommune",
+  "caseno": "2026/14924",
+  "date": "2026-12-12",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Ff8e156a9-67d6-4295-90a7-736a72dda8b3&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fa14074d3-b5f9-4adb-b941-2102bd2c19c8",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0hz5pted09ccks2hs2z593",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Huls bru - Referat møte om hovdvannledning Hobøl vannverk",
+  "party": "Hobøl vannverk; Vianova",
+  "case": "Detaljreguleringsplan for fv. 120 Huls bru - del av gbnr. 918/45 og 902/1 m.fl. - Indre Østfold kommune",
+  "caseno": "2024/14703",
+  "date": "2026-12-12",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fdb3bfd22-db8f-46a4-a888-782abcee6710&jid=https%3A%2F%2Fprod02.elementscloud.no%2F58773685-135d-4a00-8cf6-25701f714599",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma1b6yxxecjb19s7w6fnsah6",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Eiendoms- og byfornyelsesetaten",
+  "title": "Inkassovarsel - faktura 020000951",
+  "party": "Follo Brannvesen Iks; Økonomiseksjonen",
+  "case": "Ubetalte regninger og faktura - Varsler om purringer og inkasso - 2026",
+  "caseno": "2026/26",
+  "date": "2026-12-11",
+  "published": "2026-12-17",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.874780782.no%2Ff9112ffa-6f66-4c68-a33b-adb3ded24836&jid=http%3A%2F%2Fjournalpost.874780782.no%2F00d12f59-f1c0-4b27-ab87-7f128e3a9ebc",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
   "id": "einnsyn:jp_01m9z9kwmbezztg2jsfpsph6f6",
   "source_id": "regjeringen",
   "source_label": "Regjeringen (departementene)",
@@ -513,6 +627,101 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-11"
+ },
+ {
+  "id": "einnsyn:jp_01m9zjbsy8evfavtgyzmtzn97f",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Svar på Søknad om tillatelse til å avholde skogsfugl- og apportprøve i Østmarka - Norsk Vorstehhundklubb - 23.08.2027",
+  "party": "Norsk Vorstehhundklubb v/ Kim H. Nielsen; Østmarka",
+  "case": "Arrangementer - Østmarka 2026-2027",
+  "caseno": "2026/293",
+  "date": "2026-12-08",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2Fdc277eb1-7380-4fc1-ae83-5c55f01cae2e&jid=http%3A%2F%2Fjournalpost.996922766.no%2F9bd0f7ac-419a-45ef-bedc-bbfa2fff5623",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01m9zj6ssfeqmbz612abh999ee",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Svar på Spørsmål angående oppbevaring av kano ved Oslos vann og ved  fjorden",
+  "party": "*****; Østmarka",
+  "case": "Kundehenvendelser - Østmarka 2026",
+  "caseno": "2026/291",
+  "date": "2026-12-08",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F77d9a4d5-a882-4521-8c2e-d1bcad6b7937&jid=http%3A%2F%2Fjournalpost.996922766.no%2F75ffff58-619b-4ca1-add3-cf03fc565527",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01m9zj56ymen0rb1d7serv0nw3",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Turorientering Skautravern 2026/2027 - Nordre Follo og kommunene rundt",
+  "party": "*****; Østmarka",
+  "case": "Arrangementer - Østmarka 2026-2027",
+  "caseno": "2026/293",
+  "date": "2026-12-08",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2Fdc277eb1-7380-4fc1-ae83-5c55f01cae2e&jid=http%3A%2F%2Fjournalpost.996922766.no%2F13ef4041-61ee-497c-b15d-fa98f1bdb4c7",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01m9zht6e4eqrt3vr3jnzvacpm",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Svar på Etterlyser svar - Søknad om utplassering av helårslavvo ved Jerikobakken",
+  "party": "Jeriko skole v/ Bjørn Normann Bergaust; Østmarka",
+  "case": "Kundehenvendelser - Østmarka 2026",
+  "caseno": "2026/291",
+  "date": "2026-12-08",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F77d9a4d5-a882-4521-8c2e-d1bcad6b7937&jid=http%3A%2F%2Fjournalpost.996922766.no%2F4ca890f3-1959-41a5-bd65-f4e5d637cd54",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01m9zhkj01ewg8jsm7be122bxp",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Svar på Spørsmål om økologisk oppfølging av Oslos myrrestaurering",
+  "party": "*****; Østmarka",
+  "case": "Kundehenvendelser - Østmarka 2026",
+  "caseno": "2026/291",
+  "date": "2026-12-08",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F77d9a4d5-a882-4521-8c2e-d1bcad6b7937&jid=http%3A%2F%2Fjournalpost.996922766.no%2Fea501ce5-d26b-4cbb-a820-7bac619e94eb",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-17"
  },
  {
   "id": "einnsyn:jp_01m9vedadhejrbdn6s8vegx8h6",
@@ -1540,6 +1749,120 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-08"
+ },
+ {
+  "id": "einnsyn:jp_01ma15335xehs9hn8864ssvycr",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Kontrollrapport - forebyggende tiltak - 2026 - Kontroll av rovdyravvisende gjerde - Esther Reiss - Enebakk kommune",
+  "party": "Esther Reiss",
+  "case": "Kontroll av rovdyravvisende gjerde - Esther Reiss - Enebakk",
+  "caseno": "2026/55104",
+  "date": "2026-12-03",
+  "published": "2026-12-17",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Ff7930585-9383-4af6-a76f-230b87bfe4be&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fd8bfd2e6-8cf8-4eb6-8c89-a6f681b43ba2",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma10aa22e5e82g3sxw4yyc2k",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Aksept av avtalen - Restaurering av natur - etablering av hekkebiotoper for pollinerende insekter - 2026",
+  "party": "Besøkssenter våtmark Nordre Øyeren",
+  "case": "Restaurering av natur - etablering av hekkebiotoper for pollinerende insekter - 2026",
+  "caseno": "2025/45195",
+  "date": "2026-12-03",
+  "published": "2026-12-17",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--45195--2025&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fe8ad0987-65a9-4a9b-b0d5-6de9b7cfa50b",
+  "matches": [
+   "Øyeren"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0zvryre7mtchhdhsc3r9yt",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Aksept av avtale - Restaurering av natur - etablering av hekkebiotoper for pollinerende insekter - 2026",
+  "party": "Besøkssenter våtmark Nordre Øyeren",
+  "case": "Restaurering av natur - etablering av hekkebiotoper for pollinerende insekter - 2026",
+  "caseno": "2025/45195",
+  "date": "2026-12-03",
+  "published": "2026-12-17",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--45195--2025&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fab20bf1b-b54a-4fd3-8dd7-4063a02bfe62",
+  "matches": [
+   "Øyeren"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0qtkjbe5rt3k6ptwtfdywg",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Svar - reguleringsplan - Enebakk - Vik - detaljregulering for Vikhøyden - planID 477",
+  "party": "Enebakk kommune",
+  "case": "Reguleringsplan - Enebakk - Vik - detaljregulering for Vikhøyden - planID 477",
+  "caseno": "2019/50160",
+  "date": "2026-12-03",
+  "published": "2026-12-17",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--50160--2019&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F33b3cb9c-0b73-472c-bddc-6d2f552aecac",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0jdazaexm8ppb36txr0n2j",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Oversender klage - Offentleglova - Enebakk kommune - innsyn i dokumenter - offentlig anskaffelse - klager ##### ####_",
+  "party": "Enebakk kommune",
+  "case": "Offentleglova - Enebakk kommune - offentlig anskaffelse - klager ##### ####_",
+  "caseno": "2026/53998",
+  "date": "2026-12-03",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fe996bbd2-628f-44ba-b251-d257241abfae&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F7c33d915-3840-45e4-b6d1-c9a0dd689950",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01ma0hkdmaen8t4w1zh7r194hf",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Tilgang til Gjødselportalen - Landbruksdirektoratets elektroniske tjenester - tilgangsdokumentasjon 2026",
+  "party": "Enebakk kommune",
+  "case": "Landbruksdirektoratets elektroniske tjenester - tilgangsdokumentasjon 2026",
+  "caseno": "2026/1175",
+  "date": "2026-12-03",
+  "published": "2026-12-16",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--1175--2026&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F8b902ff4-ed45-4cac-855f-b487e6be2242",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-17"
  },
  {
   "id": "einnsyn:jp_01m9x7vnjyejqbhyz0r0e7z2s6",
