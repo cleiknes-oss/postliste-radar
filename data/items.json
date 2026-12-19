@@ -304,6 +304,25 @@
   "first_seen": "2026-12-17"
  },
  {
+  "id": "einnsyn:jp_01ma4hd7rjehfvhes84kyqhzqc",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Kommunal- og distriktsdepartementet",
+  "title": "Svar på klage - Søknad om støtte til prosjektet «Naturen uten grenser – forprosjekt for grenseoverskridende samarbeid mellom Nordland nasjonalparksenter og Silvermuseet»",
+  "party": "Info Barents; Seksjon for områdesatsing nord",
+  "case": "Oppdragsbrev til Barentssekretariatet IKS 2026",
+  "caseno": "2026/86",
+  "date": "2026-12-11",
+  "published": "2026-12-18",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--972417858--86--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--972417858--27309--43--2026",
+  "matches": [
+   "nasjonalparksenter"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
   "id": "einnsyn:jp_01ma37jaezea1vzrbj9wvk0jr0",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -628,6 +647,82 @@
   "first_seen": "2026-12-14"
  },
  {
+  "id": "einnsyn:jp_01ma4jqev4ea9rvvg8bbdjbnhe",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Folkehelseinstituttet",
+  "title": "Hjelp med vaksinegjennomgang",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Vaksinerådgivning - Henvendelser fra helsepersonell, kommuner, fylkeskommuner, bedrifter, foreninger m.fl. - 2. halvår (juli - desember) - 2026 - Samlesak",
+  "caseno": "2026/3489",
+  "date": "2026-12-10",
+  "published": "2026-12-18",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--983744516--3489--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--983744516--2026--3489--2383--2026",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
+  "id": "einnsyn:jp_01ma4h9bm2extb68v3va9f2rg7",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001421 om strålekilde KREG0009468",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001421 om strålekilde KREG0009468 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4239",
+  "date": "2026-12-10",
+  "published": "2026-12-18",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4239--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4239--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
+  "id": "einnsyn:jp_01ma4h95tseearaqpfqyfneedm",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Svar om mulig dialogmøte om håndtering av radioaktivt avfall etter nukleærmedisinsk behandling",
+  "party": "OSLO UNIVERSITETSSYKEHUS HF; ST. OLAVS HOSPITAL HF",
+  "case": "Håndtering av radioaktivt avfall fra pasienter etter nukleærmedisinsk behandling",
+  "caseno": "2026/3989",
+  "date": "2026-12-10",
+  "published": "2026-12-18",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--3989--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--3989--2--2026",
+  "matches": [
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
+  "id": "einnsyn:jp_01ma4h7kcde7q95t2b6p0b1x46",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Ber om kontaktopplysninger",
+  "party": "NORCONSULT NORGE AS",
+  "case": "Statens vegvesen tillatelse til radioaktiv forurensning og håndtering av radioaktivt avfall (TU13-04-1) - Videre oppfølging",
+  "caseno": "2023/5311",
+  "date": "2026-12-10",
+  "published": "2026-12-18",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--5311--2023&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2023--5311--11--2026",
+  "matches": [
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
   "id": "einnsyn:jp_01ma1wc4yzekyardr4mkve392v",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -760,6 +855,25 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-14"
+ },
+ {
+  "id": "einnsyn:jp_01ma4my77hehwa75wfkaabts0s",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Integrerings- og mangfoldsdirektoratet",
+  "title": "Bosetting av flyktninger",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Bosettingskorrespondanse - Enebakk kommune",
+  "caseno": "2024/2266",
+  "date": "2026-12-09",
+  "published": "2026-12-18",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--987879696--2266--2024&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--987879696--2024--2266--63--2026",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-19"
  },
  {
   "id": "einnsyn:jp_01ma1wc755effbz567tssn7w3j",
@@ -1053,13 +1167,13 @@
   "agency": "Akershus fylkesråd",
   "title": "Rælingen kommune - Fv. 120 - Gbnr 103/96 - Nedre Rælingsveg - Nygg - Søknad",
   "party": "UNIK ARKITEKT AS",
-  "case": "Rælingen kommune - Fv. 120 - Gbnr 103/96 - Nedre Rælingsveg - Nygg",
-  "caseno": "2026/43256",
+  "case": "Rælingen kommune - Gbnr 103/96 - Nedre Rælingsveg 185 - Nytt bygg",
+  "caseno": "2026/43330",
   "date": "2026-12-09",
   "published": "2026-12-13",
   "doctype": "Inngående",
   "direction": "I",
-  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F3b9f4630-d26a-42ec-9d63-d34d2e7cb907&jid=https%3A%2F%2Fprod02.elementscloud.no%2F8ead04c6-08dd-4e86-a1ad-c7c74d64f113",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F56fc1e31-592a-4203-9762-e051bf398471&jid=https%3A%2F%2Fprod02.elementscloud.no%2F8ead04c6-08dd-4e86-a1ad-c7c74d64f113",
   "matches": [
    "Fv. 120"
   ],
