@@ -1,5 +1,62 @@
 [
  {
+  "id": "einnsyn:jp_01maaxf9vbeg994t09jhvznzm2",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Svar på henvendelse angående gangfelt - Lillestrøm kommune - Storgata ved Gjerdrumsgata - Fv. 120",
+  "party": "##### ##### ####_",
+  "case": "Lillestrøm kommune - Storgata ved Gjerdrumsgata - Farlig fotgjengerfelt",
+  "caseno": "2026/43226",
+  "date": "2026-12-16",
+  "published": "2026-12-20",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F2e67a114-7711-46ae-bf76-8083bb729010&jid=https%3A%2F%2Fprod02.elementscloud.no%2F29713165-a7e9-4946-b47a-ea6642cb64b7",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maawxfjwex78zt4mz8hehy7r",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Tilbakemelding på henvendelse om økende trafikkstøy og anmodning om tiltak ved Åsenhangen – fv. 120 Gjerdrumsveien – i Lillestrøm kommune",
+  "party": "Åsenenga brl",
+  "case": "Lillestrøm kommune - Fv. 120 - Åsenhagen på Skedsmokorset - Økende trafikkstøy",
+  "caseno": "2026/41797",
+  "date": "2026-12-16",
+  "published": "2026-12-20",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F27091757-4c21-44a1-8740-e04df7a9cc57&jid=https%3A%2F%2Fprod02.elementscloud.no%2F29491f1d-d5d8-41f5-8a4d-5199f340afad",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maaw7e75evwr3cf34mmycmdr",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Uttalelse til høring - detaljregulering - fv. 120 x fv. 115 - kryssombygging Rødsund - Våler kommune",
+  "party": "ØSTFOLD FYLKESKOMMUNE, Kulturarv",
+  "case": "Våler kommune - detaljregulering - fv. 120 x fv. 115 - kryssombygging Rødsund",
+  "caseno": "2024/20375",
+  "date": "2026-12-16",
+  "published": "2026-12-20",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fad3c6931-389a-4a05-a9c6-3215f2abb5fc&jid=https%3A%2F%2Fprod02.elementscloud.no%2F13999039-9ace-4f7c-b0eb-0a2f7372ea97",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "einnsyn:jp_01ma359x24egc9cjn56njbj064",
   "source_id": "akershusfk",
   "source_label": "Akershus fylkeskommune",
@@ -188,6 +245,82 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-18"
+ },
+ {
+  "id": "einnsyn:jp_01maay2mxnegh8psx3yrtq1fat",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Utdanningsdirektoratet",
+  "title": "Oppgjørsbrev for høsten 2026 - private grunnskoler i Norge og utlandet - Østmarka skole​",
+  "party": "Østmarka skole",
+  "case": "Private grunnskoler - elevtilskudd - Østmarka skole",
+  "caseno": "2024/2082",
+  "date": "2026-12-14",
+  "published": "2026-12-20",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F6053bd98-d714-4d2f-ba52-a01762365979&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fb734572d-fb96-4098-81db-42441f90dfb0",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maawjer2esqskpdmcfr7wk1w",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Sivilombudet",
+  "title": "Orientering om klage til Sivilombudet - manglende svar på krav om sakskostnader",
+  "party": "NAV ØST-VIKEN PRESTEGÅRDSVEIEN 3 ENEBAKK",
+  "case": "Lang saksbehandlingstid/manglende svar - Sakskostnader - Sykepenger - Omgjøring av vedtak - Nav Enebakk",
+  "caseno": "2026/8308",
+  "date": "2026-12-14",
+  "published": "2026-12-20",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Feinnsyn.sivilombudet.no%2F9ba7c396-d839-4e7c-8db4-f722d812329e&jid=https%3A%2F%2Feinnsyn.sivilombudet.no%2F31dc03a5-44c1-4e2f-9ef0-b31fe9c0369d",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maaw0ze9etbvnea3rf2prcmv",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for samfunnssikkerhet og beredskap",
+  "title": "Vedrørende prioritering til ledelse A - DSB",
+  "party": "FOLLO BRANNVESEN IKS",
+  "case": "Brann- og redningsskolen - Ledelse A - Fjelldal - 04.10. - 29.10.2027",
+  "caseno": "2026/11395",
+  "date": "2026-12-14",
+  "published": "2026-12-20",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod01.elementscloud.no%2Febcb4ccf-d50d-44a4-ae01-2098e48abfaa&jid=https%3A%2F%2Fprod01.elementscloud.no%2Fc95dbfe6-3ebc-4930-98ad-f575119b33be",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maav7b1re7gbvmkp5jr8jafk",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Sivilombudet",
+  "title": "Svar på klage som gjelder manglende svar på sakskostnadskrav",
+  "party": "OSLOADVOKATENE AS",
+  "case": "Lang saksbehandlingstid/manglende svar - Sakskostnader - Sykepenger - Omgjøring av vedtak - Nav Enebakk",
+  "caseno": "2026/8308",
+  "date": "2026-12-14",
+  "published": "2026-12-20",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Feinnsyn.sivilombudet.no%2F9ba7c396-d839-4e7c-8db4-f722d812329e&jid=https%3A%2F%2Feinnsyn.sivilombudet.no%2F2570576d-2fb5-4371-8a88-181fcefa3947",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-21"
  },
  {
   "id": "einnsyn:jp_01ma3xtm4aeapt56trnpvnwc0y",
@@ -1482,6 +1615,63 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-11"
+ },
+ {
+  "id": "einnsyn:jp_01mab9qqzve2e83kp3z5wfy5gn",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Klage - Kommunehelsetjeneste - behandling - Enebakk kommune ***** ***** ***** ***** *****",
+  "party": "####_",
+  "case": "Kommunehelsetjeneste - behandling - Enebakk kommune ***** ***** ***** ***** *****",
+  "caseno": "2026/57309",
+  "date": "2026-12-07",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Ff20959a7-f0f6-4405-8de6-d62847596773&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F8b77907d-3ba0-427c-941f-85fb925bf208",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01mab13899er5stzjnhweq4vd4",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Til klagebehandling - Matrikkel - Enebakk 108/37 - Svinesveien 169 - oppmåling grensepunkter i vann",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Matrikkel - Enebakk 108/37 - Svinesveien 169 - oppmåling grensepunkter i vann",
+  "caseno": "2026/57322",
+  "date": "2026-12-07",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fcfa5643f-b0dc-43ff-9e4d-d5682b4a62b8&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fa8a2b098-2c23-4b23-8fdd-6e4120d25623",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maazavdee6t8e098a64kd0x1",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Fra fordelingsteam - spesialisthelsetjeneste - behandling - St. Olavs hospital avdeling Østmarka - ***** ***** ***** ***** *****",
+  "party": "",
+  "case": "Spesialisthelsetjeneste - behandling - St. Olavs hospital avdeling Østmarka - ***** ***** ***** ***** *****",
+  "caseno": "2026/15704",
+  "date": "2026-12-07",
+  "published": "2026-12-21",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Feea9b75e-b51f-492e-8cba-74389ceaae97&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fd26fac23-835c-417f-b453-4772714ebc0e",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-21"
  },
  {
   "id": "einnsyn:jp_01ma29q5nee3d9vft3e9yrd6y2",
