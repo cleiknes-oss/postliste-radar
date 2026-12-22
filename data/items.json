@@ -1,5 +1,140 @@
 [
  {
+  "id": "einnsyn:jp_01mae9fyrcerjsgmezk6pv0e7c",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Plan- og bygningsetaten",
+  "title": "Uttalelse fra Vann- og avløpsetaten",
+  "party": "*",
+  "case": "Ukjent adresse - Bestilling av oppstartsmøte - Etablering av turvei mellom Sand gård og Setertjern i Østmarka",
+  "caseno": "2026/13615",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--971040823--13615--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--971040823--2026--13615--4--2026",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mae9k4msezq9vqahcbvg9g4r",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Plan- og bygningsetaten",
+  "title": "Ferdigattest - Smedveien 7 - Østmarka - Stikkledning for spillvann",
+  "party": "*; *",
+  "case": "Smedveien 7 - østmarka - Tilkobling av spillvannsledning",
+  "caseno": "2026/14374",
+  "date": "2026-12-17",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--971040823--14374--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--971040823--2026--14374--3--2026",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01made22xde3vrjcs32g7mcz6s",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Enebakk kommune - Reguleringsplan - Arealplan-ID 3220_481 - Bjerklundsbakken - Varsel om planoppstart",
+  "party": "NORCONSULT NORGE AS",
+  "case": "Enebakk kommune - Reguleringsplan - Arealplan-ID 3220_481 - Bjerklundsbakken",
+  "caseno": "2026/43863",
+  "date": "2026-12-17",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fa601bb44-d839-46b1-baf1-b14834ab57a4&jid=https%3A%2F%2Fprod02.elementscloud.no%2F61133d19-3f80-42e9-816a-bb0e1197fdac",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01maddk41we7pasjbjj6h16psq",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Innkalling til konstituerende møte i Østmarka nasjonalparkstyre",
+  "party": "##### ##### ##### ##### ####_",
+  "case": "Henvendelser og invitasjoner - fylkesråd for plan, kulturminnevern, klima og miljø, Solveig Schytz, 2023-2027",
+  "caseno": "2023/50",
+  "date": "2026-12-17",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F81bddef2-a7da-4073-8be3-5e2f82a94d69&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fb0a12153-a71b-46ae-afb2-d8d013ac9101",
+  "matches": [
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01maddjf92etrsyhwmmvjjdsjh",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Enebakk kommune - Fv. 120 - Tomterveien 89 - tilbud og signering av avtale om rettighet",
+  "party": "##### ####_",
+  "case": "Gjerdrum kommune - Fv 120 Tomterveien - gbnr 89/1 - Grunnerverv",
+  "caseno": "2026/35527",
+  "date": "2026-12-17",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F4b214356-5b2c-4008-ad59-e48a115b7fd8&jid=https%3A%2F%2Fprod02.elementscloud.no%2F8405dbe8-2443-495e-8639-2a1d8c01f6ac",
+  "matches": [
+   "Enebakk",
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01maddc6zjez3rt7ya5hnw50n5",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Kopi - Enebakk kommune - Byggesak - Gbnr 79/1 - Brevigveien 224 - Nordre Brevig gård - Flisfyringsanlegg - Tillatelse til etablering",
+  "party": "Enebakk kommune",
+  "case": "Enebakk kommune - Byggesak - Gbnr 79/1 - Brevigveien 224 - Nordre Brevig gård - Flisfyringsanlegg",
+  "caseno": "2026/42909",
+  "date": "2026-12-17",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F8e501b3e-2821-42ee-b593-027c21b5d7f1&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fd6887e51-e8f6-4653-939a-2807997c1d60",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mabyn71eeda9wgpxw2wvhnrz",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Brann- og redningsetaten",
+  "title": "Innspill fra brannsjef",
+  "party": "Follo brannvesen; Seksjon økonomi",
+  "case": "Felles anskaffelsesenhet",
+  "caseno": "2026/30882",
+  "date": "2026-12-16",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.876820102.no%2F5b781f96-a2c4-41d1-9bc3-9767f7a78078&jid=http%3A%2F%2Fjournalpost.876820102.no%2F558680b4-3a08-40a1-a9a6-b1123003b96c",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
   "id": "einnsyn:jp_01maaxf9vbeg994t09jhvznzm2",
   "source_id": "akershusfk",
   "source_label": "Akershus fylkeskommune",
@@ -435,6 +570,329 @@
    "Fv. 120"
   ],
   "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qw1reywtqahx7383ep9t",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001475 om strålekilde KREG0003681",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001475 om strålekilde KREG0003681 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4254",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4254--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4254--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qv3fe6sad1wgp0f3nfmy",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001472 om strålekilde KREG0003682",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001472 om strålekilde KREG0003682 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4253",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4253--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4253--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qsjhe4wahpfrwfzdjdw4",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001434 om strålekilde KREG0003687",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001434 om strålekilde KREG0003687 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4245",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4245--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4245--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qsfce3tvk3c8qew83pw9",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001469 om strålekilde KREG0003684",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001469 om strålekilde KREG0003684 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4252",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4252--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4252--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qsa2e41a14zj6nmgk8b7",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001476 om strålekilde KREG0003680",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001476 om strålekilde KREG0003680 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4251",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4251--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4251--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qs3meh8acrb26ncs3bdx",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001423 om strålekilde KREG0007875",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001423 om strålekilde KREG0007875 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4248",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4248--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4248--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qs06e0qr1hmkv9g8r02s",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001426 om strålekilde KREG0005212",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001426 om strålekilde KREG0005212 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4250",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4250--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4250--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qryae66tcvaynm6h2bmg",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001424 om strålekilde KREG0007874",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001424 om strålekilde KREG0007874 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4247",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4247--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4247--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qrq2ewnt7hswzc93vkm6",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001471 om strålekilde KREG0003683",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001471 om strålekilde KREG0003683 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4246",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4246--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4246--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qrq1efyt21p7s6exp68v",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001466 om strålekilde KREG0003686",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001466 om strålekilde KREG0003686 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4249",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4249--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4249--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qqd2ermv55epb1fnrnw4",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001433 om strålekilde KREG0003696",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001433 om strålekilde KREG0003696 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4244",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4244--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4244--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qpwxetcsn1ezb99c6dsp",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001425 om strålekilde KREG0006528",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001425 om strålekilde KREG0006528 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4240",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4240--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4240--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qpn3eayva4df3w6d79t7",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001427 om strålekilde KREG0003703",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001427 om strålekilde KREG0003703 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4243",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4243--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4243--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qn52e5n8c0h9zhnrg0sa",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001468 om strålekilde KREG0003685",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001468 om strålekilde KREG0003685 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4238",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4238--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4238--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qmx5ejnt283abkwpz67p",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Høringsuttalelse",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Søknad om tillatelse for Avfallshåndtering - atom - INSTITUTT FOR ENERGITEKNIKK STI",
+  "caseno": "2026/3028",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--3028--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--3028--5--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qmefed3b2a1xsf2hja0p",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001429 om strålekilde KREG0003697",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001429 om strålekilde KREG0003697 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4241",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4241--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4241--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mac0qm8vew8rvet1ntne4epq",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Utgående melding MES0001428 om strålekilde KREG0003698",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Melding MES0001428 om strålekilde KREG0003698 - NORSK NUKLEÆR DEKOMMISJONERING",
+  "caseno": "2026/4242",
+  "date": "2026-12-11",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4242--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4242--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-22"
  },
  {
   "id": "einnsyn:jp_01ma4hd7rjehfvhes84kyqhzqc",
@@ -1368,6 +1826,44 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-11"
+ },
+ {
+  "id": "einnsyn:jp_01madh1zb1efkrbfqr50zh2fpt",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Troms og Finnmark",
+  "title": "Statusrapport - utfylling i sjø og vassdrag - Naustveien 17 - Senja kommune - Leiknes AS",
+  "party": "LEIKNES AS",
+  "case": "Utfylling i sjø og vassdrag - Naustveien 17 - Senja kommune - Leiknes AS",
+  "caseno": "2021/11183",
+  "date": "2026-12-08",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--967311014--11183--2021&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F181adf2e-392f-4af7-9482-dabfd19bc86b",
+  "matches": [
+   "Leiknes"
+  ],
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01madftra1e0g861t5kkg8ne8j",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Statsforvalteren i Trøndelag",
+  "title": "Tilbakemelding på henvendelse - spesialisthelsetjeneste - behandling - St. Olavs hospital avdeling Østmarka - ***** ***** ***** ***** *****",
+  "party": "####_",
+  "case": "Spesialisthelsetjeneste - behandling - St. Olavs hospital avdeling Østmarka - ***** ***** ***** ***** *****",
+  "caseno": "2026/15704",
+  "date": "2026-12-08",
+  "published": "2026-12-21",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Feea9b75e-b51f-492e-8cba-74389ceaae97&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F9eece6ec-eb98-40fd-982f-7b2abb722f8d",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-22"
  },
  {
   "id": "einnsyn:jp_01m9zjbsy8evfavtgyzmtzn97f",
@@ -15303,6 +15799,26 @@
    "Fv. 120"
   ],
   "first_seen": "2026-11-16"
+ },
+ {
+  "id": "einnsyn:jp_01macdee86enbrqbg4hzw06t21",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Høringsuttalelse til oppstartsmelding for framtidig vern - Prestegårdsskogen i Jevnaker - Verneplan for utvidelse av Østmarka nasjonalpark - Gamsrød og Halvfaråsen naturreservat",
+  "party": "##### ####_",
+  "case": "Verneplan for utvidelse av Østmarka nasjonalpark - Gamsrød og Halvfaråsen naturreservat",
+  "caseno": "2026/2914",
+  "date": "2026-10-27",
+  "published": "2026-12-21",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--2914--2026&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F1167ddc3-c413-46c3-be67-faef8a951fc6",
+  "matches": [
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-22"
  },
  {
   "id": "einnsyn:jp_01m7n2a1xvewv92n3kp34zysdc",
