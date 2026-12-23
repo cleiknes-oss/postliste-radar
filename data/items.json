@@ -1,5 +1,138 @@
 [
  {
+  "id": "einnsyn:jp_01mag0wegme0nscanb3bkhmch0",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Svar på ny henvendelse - Lillestrøm kommune - Fv. 120 - Gjerdrumsveien 42",
+  "party": "##### ####_",
+  "case": "Lillestrøm kommune - Gjerdrumsveien 42 - Anmodning om etablering av gangfelt",
+  "caseno": "2026/42223",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fb0bccc46-0d9b-4960-97c5-ce2e39d57e22&jid=https%3A%2F%2Fprod02.elementscloud.no%2F47367c23-d8dc-4ce4-814e-dd8f7061038d",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mag03ygsefdrv628yczh229s",
+  "source_id": "akershusfk",
+  "source_label": "Akershus fylkeskommune",
+  "agency": "Akershus fylkesråd",
+  "title": "Rapport - Nordre Øyeren Fuglestasjon - Økologisk overvåking av vannfugl i Nordre Øyeren - Tilskudd til vilttiltak 2025",
+  "party": "NORDRE ØYEREN FUGLESTASJON",
+  "case": "Nordre Øyeren Fuglestasjon - Økologisk overvåking av vannfugl i Nordre Øyeren - Tilskudd til vilttiltak 2025",
+  "caseno": "2024/53913",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F0b8a5a14-2a60-4f6d-8f9c-b7295a890d5d&jid=https%3A%2F%2Fprod02.elementscloud.no%2F8cb60ac0-a3f1-4dcb-a11e-2cce6d40b888",
+  "matches": [
+   "Øyeren"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mafzxcd7ebt8f0530ccq5ehc",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Tilbakemelding på - vedtak - søknad om ny avkjørsel - dispensasjon fra byggegrense - fv. 120 - gbnr. 18/2 og 18/7 - Våler kommune",
+  "party": "ELVIA AS",
+  "case": "Avkjørsel - fv. 120 - gbnr. 18/2 og 18/7 - Hobølveien - Middagsåsen transformatorstasjon - Våler kommune",
+  "caseno": "2026/14924",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Ff8e156a9-67d6-4295-90a7-736a72dda8b3&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fe6ab10de-8700-4be2-804a-ec643121989a",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mafzrrczea09ceedg7jme8v4",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Vedtak - søknad om ny avkjørsel - dispensasjon fra byggegrense - fv. 120 - gbnr. 18/2 og 18/7 - Våler kommune",
+  "party": "ELVIA AS; ELVIA AS",
+  "case": "Avkjørsel - fv. 120 - gbnr. 18/2 og 18/7 - Hobølveien - Middagsåsen transformatorstasjon - Våler kommune",
+  "caseno": "2026/14924",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Ff8e156a9-67d6-4295-90a7-736a72dda8b3&jid=https%3A%2F%2Fprod02.elementscloud.no%2Ff51c0cb6-cd8f-4284-91cb-e671c4c4b34b",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mafzr03rekhtbctnjdk8tkre",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Uttalelse til offentlig ettersyn - detaljregulering - gang- og sykkelvei - fv. 120 x fv. 115 - Augerød - kryssombygging Rødsund - Våler kommune",
+  "party": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+  "case": "Våler kommune - detaljregulering - fv. 120 x fv. 115 - kryssombygging Rødsund",
+  "caseno": "2024/20375",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Fad3c6931-389a-4a05-a9c6-3215f2abb5fc&jid=https%3A%2F%2Fprod02.elementscloud.no%2F82930120-fee2-4589-a2f1-06f8948bbe94",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mafzqygve948dvvcefk2ajn9",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Kopi av vedtak - søknad om ny avkjørsel - dispensasjon fra byggegrense - fv. 120 - gbnr. 18/2 og 18/7 - Våler kommune",
+  "party": "VÅLER KOMMUNE",
+  "case": "Avkjørsel - fv. 120 - gbnr. 18/2 og 18/7 - Hobølveien - Middagsåsen transformatorstasjon - Våler kommune",
+  "caseno": "2026/14924",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2Ff8e156a9-67d6-4295-90a7-736a72dda8b3&jid=https%3A%2F%2Fprod02.elementscloud.no%2F7f8a34aa-aaa0-43f5-8bb8-1642483c89d1",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maehqh9hexytxk5035w9bqac",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Husbanken",
+  "title": "Databehandleravtale for Enebakk 964949581",
+  "party": "Enebakk; Husbanken",
+  "case": "Databehandleravtaler Startskudd",
+  "caseno": "2026/38776",
+  "date": "2026-12-18",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--942114184--38776--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--942114184--2026--38776--336--2026",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
   "id": "einnsyn:jp_01mae9fyrcerjsgmezk6pv0e7c",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -17,6 +150,101 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01maedx26fe1banhs6erche377",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "NND - referat fra etatsstyringsmøte 111126",
+  "party": "Norsk nukleær dekommisjonering; Seksjon for budsjett, styring og nukleær opprydding",
+  "case": "Norsk nukleær dekommisjonering (NND) - styringsdialog og budsjett 2026",
+  "caseno": "2025/7657",
+  "date": "2026-12-17",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--7657--2025&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--48275--92--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maedvccre51t75gmv5dgcz64",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "NND - bakgrunnsmateriale til møte 151226 om KS-prosjektene",
+  "party": "",
+  "case": "Norsk nukleær dekommisjonering (NND) - styringsdialog og budsjett 2026",
+  "caseno": "2025/7657",
+  "date": "2026-12-17",
+  "published": "2026-12-22",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--7657--2025&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--47780--90--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maedv5phetarmkgc15160eye",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "NND - utkast til referat fra etatsstyringsmøte 111126",
+  "party": "",
+  "case": "Norsk nukleær dekommisjonering (NND) - styringsdialog og budsjett 2026",
+  "caseno": "2025/7657",
+  "date": "2026-12-17",
+  "published": "2026-12-22",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--7657--2025&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--46664--91--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maedv5k9ew8v28xvtpsz8pke",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "Godkjenning til drift av kombinert lager og deponi for lav og mellomaktivt radioaktivt avfall (KLDRA) i Himdalen - kopi av brev",
+  "party": "Direktoratet for strålevern og atomsikkerhet; Seksjon for budsjett, styring og nukleær opprydding",
+  "case": "Godkjenning til drift av kombinert lager og deponi for lav og mellomaktivt radioaktivt avfall (KLDRA) i Himdalen - kopi av brev",
+  "caseno": "2026/8097",
+  "date": "2026-12-17",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--8097--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--48237--1--2026",
+  "matches": [
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maedv55kempscvwep228149g",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Nærings- og fiskeridepartementet",
+  "title": "NND - rapport om avfallshåndtering",
+  "party": "Norsk nukleær dekommisjonering; Seksjon for budsjett, styring og nukleær opprydding",
+  "case": "Norsk nukleær dekommisjonering (NND) - styringsdialog og budsjett 2026",
+  "caseno": "2025/7657",
+  "date": "2026-12-17",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--912660680--7657--2025&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--912660680--45936--87--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-23"
  },
  {
   "id": "einnsyn:jp_01mae9k4msezq9vqahcbvg9g4r",
@@ -116,6 +344,120 @@
   "first_seen": "2026-12-22"
  },
  {
+  "id": "einnsyn:jp_01mag2nfwwedh8zrc99t6x8jvw",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Miljødirektoratet",
+  "title": "DSAs vurdering av om utvidelse krever konsekvensutredning",
+  "party": "Direktoratet for strålevern og atomsikkerhet",
+  "case": "Wergeland Halsvik AS - Stangeneset industrideponi for radioaktivt avfall - Gulen kommune - 2025–2029 (sak 2022/3624 i Mdir 13-24)",
+  "caseno": "2025/2667",
+  "date": "2026-12-16",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F51a546b7-e207-4c4c-a14b-142f46e07880&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fb10bfbfc-9975-4137-a182-49676064e543",
+  "matches": [
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mag0ycgeevvr8badsd82pmdw",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for samfunnssikkerhet og beredskap",
+  "title": "Oversendelse av tilsynsrapport - Forhåndsvarsel om vedtak",
+  "party": "FOLLO BRANNVESEN IKS",
+  "case": "FOLLO BRANNVESEN IKS - tilsyn med brann- og redningsvesenets forebyggende arbeid og beredskap 2026",
+  "caseno": "2026/12156",
+  "date": "2026-12-16",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod01.elementscloud.no%2F0f0b6cba-6bcc-441a-8ceb-653752d361e1&jid=https%3A%2F%2Fprod01.elementscloud.no%2F61043673-12c3-474e-a99d-331b52686234",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maeq990neqws4ecdk3rvqvjd",
+  "source_id": "regjeringen",
+  "source_label": "Regjeringen (departementene)",
+  "agency": "Helse- og omsorgsdepartementet",
+  "title": "Oversendelse av innstilling søknad om konsesjon Kjeller",
+  "party": "Direktoratet for strålevern og atomsikkerhet; JUR seksjon for juridisk folkehelsearbeid",
+  "case": "Høring - Søknad fra Norsk nukleær dekommisjonering (NND) om konsesjon for atomanlegg på Kjeller",
+  "caseno": "2026/4032",
+  "date": "2026-12-16",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--983887406--4032--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--983887406--54663--3--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maej9tqpezjbsgg04s8hvjmq",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bydel Søndre Nordstrand",
+  "title": "Kopi av rapport fra tilsyn med Østmarka ungdomstiltak",
+  "party": "Statsforvalteren i Østfold Buskerud Oslo og Akershus; Navn ikke oppgitt",
+  "case": "Tilsyn ved barneverninstitusjon - Østmarka ungdomstiltak",
+  "caseno": "2026/2081",
+  "date": "2026-12-16",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.972408875.no%2F733f864f-daf5-4b51-991a-2d7f431ec976&jid=http%3A%2F%2Fjournalpost.972408875.no%2F3df4c8e1-0b60-48c2-9052-17a8e1a2b884",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maej30bzeefsjxfg3g9yshz8",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Byantikvaren",
+  "title": "Østmarka - turvei mellom Sand gård og Setertjern - BYAs innspill til oppstartsmøtet",
+  "party": "OSLO KOMMUNE PLAN- OG BYGNINGSETATEN; Planavdeling",
+  "case": "Østmarka - turvei mellom Sand gård og Setertjern - detaljregulering",
+  "caseno": "2026/2011",
+  "date": "2026-12-16",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.976819993.no%2F70c1c041-f7fa-427d-9b5c-3266694e3293&jid=http%3A%2F%2Fjournalpost.976819993.no%2F2608387d-c2d7-474c-b1a3-78ab4f40d99d",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maeckn8te3a9n1yt4wn14cm9",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Nordland fylkeskommune",
+  "title": "Rapportering",
+  "party": "",
+  "case": "Tilskudd - 2026 - Tilskudd til kulturtransport - Busstur med 50 pensjonister til Nordland nasjonalparksenter - Fauske menighet, diakoni",
+  "caseno": "2026/3462",
+  "date": "2026-12-16",
+  "published": "2026-12-22",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.964982953.no%2Fb8cb5398-0798-455f-bb91-819412df7760&jid=http%3A%2F%2Fjournalpost.964982953.no%2F57f1cd9d-7f53-4f5a-870c-b0feb8ad1f6f",
+  "matches": [
+   "nasjonalparksenter"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
   "id": "einnsyn:jp_01mabyn71eeda9wgpxw2wvhnrz",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -190,6 +532,25 @@
    "Fv. 120"
   ],
   "first_seen": "2026-12-21"
+ },
+ {
+  "id": "einnsyn:jp_01maej41fwe8vrfzqz93g735wa",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Byantikvaren",
+  "title": "Arkeologisk vurdering",
+  "party": "",
+  "case": "Østmarka - turvei mellom Sand gård og Setertjern - detaljregulering",
+  "caseno": "2026/2011",
+  "date": "2026-12-15",
+  "published": "2026-12-22",
+  "doctype": "Notat",
+  "direction": "N",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.976819993.no%2F70c1c041-f7fa-427d-9b5c-3266694e3293&jid=http%3A%2F%2Fjournalpost.976819993.no%2Fe19a8664-e1cb-4a4e-a403-f0c8374d4d9f",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
  },
  {
   "id": "einnsyn:jp_01ma359x24egc9cjn56njbj064",
@@ -380,6 +741,82 @@
    "Enebakk"
   ],
   "first_seen": "2026-12-18"
+ },
+ {
+  "id": "einnsyn:jp_01mafr820gexrt90cgj9tzcc3z",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Innsyn i byggesak om oppsetting av gjerde ved Rustadsaga",
+  "party": "*****; Østmarka",
+  "case": "Innsyn - Desember 2026",
+  "caseno": "2026/83461",
+  "date": "2026-12-14",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F3520bb04-924c-4c6a-ba00-97eb2b5addee&jid=http%3A%2F%2Fjournalpost.996922766.no%2Fb7e5d879-8748-458c-b934-28c2ea321a2e",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mafmecwkev1sa9jk6tsfjw6q",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Søknad om grunneiertillatelse - Labbeløype - Grønliåsen",
+  "party": "Follomarkas Venner v/ Endre Løvaas; Østmarka",
+  "case": "Kundehenvendelser - Østmarka 2026",
+  "caseno": "2026/291",
+  "date": "2026-12-14",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F77d9a4d5-a882-4521-8c2e-d1bcad6b7937&jid=http%3A%2F%2Fjournalpost.996922766.no%2Fca0e9f77-fc17-458b-9a0e-af596462f0ad",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mafbp1htemavya6w4z1cwv7b",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Forespørsel om salg av snøproduksjonsutstyr fra Skullerud",
+  "party": "*****; Østmarka",
+  "case": "Kundehenvendelser - Østmarka 2026",
+  "caseno": "2026/291",
+  "date": "2026-12-14",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F77d9a4d5-a882-4521-8c2e-d1bcad6b7937&jid=http%3A%2F%2Fjournalpost.996922766.no%2Fc0b89b09-0331-480c-adb8-7adab1677462",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01maf7avq9et5v8bqth1zfs2e7",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Bymiljøetaten",
+  "title": "Ny henvendelse - Bråk parkeringsplass mot Mariholtet",
+  "party": "*****; Østmarka",
+  "case": "Kundehenvendelser - Østmarka 2026",
+  "caseno": "2026/291",
+  "date": "2026-12-14",
+  "published": "2026-12-22",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.996922766.no%2F77d9a4d5-a882-4521-8c2e-d1bcad6b7937&jid=http%3A%2F%2Fjournalpost.996922766.no%2F9d795436-e437-46eb-933a-8b22b22dfa1a",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
  },
  {
   "id": "einnsyn:jp_01maay2mxnegh8psx3yrtq1fat",
@@ -1446,6 +1883,46 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-14"
+ },
+ {
+  "id": "einnsyn:jp_01magbvnzzey983mp1rwyhatcv",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Søknad - Østmarka nasjonalpark - Bysetermåsan - avholde skogsfugl- og apportprøve - Norsk Vorstehhundklubb",
+  "party": "Kim Dan Blikk AS",
+  "case": "Østmarka nasjonalpark - Bysetermåsan - avholde skogsfugl- og apportprøve - Norsk Vorstehhundklubb",
+  "caseno": "2026/57891",
+  "date": "2026-12-09",
+  "published": "2026-12-23",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F176826ef-90d4-4865-afd4-595944d784ab&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F0847f994-95d7-49f6-8f41-51a27ad6c333",
+  "matches": [
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "einnsyn:jp_01mag385wzenfvdmtr5mgmnxbh",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Søknad - Østmarka nasjonalpark og Østmarka friluftslivsområde - 2026 - 2028 - felling av trær - vedlikehold av turveier - Foreningen ØX",
+  "party": "Foreningen ØX",
+  "case": "Østmarka nasjonalpark og Østmarka friluftslivsområde - 2026 - 2028 - felling av trær - vedlikehold av turveier - Foreningen ØX",
+  "caseno": "2026/56015",
+  "date": "2026-12-09",
+  "published": "2026-12-23",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fff1d5f68-9416-4176-ae7e-8c32fe7ffe4d&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fdc8baeee-5543-4cc4-aba1-8f48f0f503de",
+  "matches": [
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
  },
  {
   "id": "einnsyn:jp_01ma4my77hehwa75wfkaabts0s",
@@ -2815,6 +3292,25 @@
    "Norsk nukleær dekommisjonering"
   ],
   "first_seen": "2026-12-09"
+ },
+ {
+  "id": "einnsyn:jp_01maez1hjpeept84x5jzfcsmbt",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Utdanningsetaten",
+  "title": "Varsel om pålegg - Østmarka",
+  "party": "OSLO KOMMUNE PLAN- OG BYGNINGSETATEN; Bakås skole",
+  "case": "Varsel om pålegg - Østmarka",
+  "caseno": "2026/32572",
+  "date": "2026-12-04",
+  "published": "2026-12-22",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.976820037.no%2F0d7df136-a25e-4081-a50a-6739da78bccb&jid=http%3A%2F%2Fjournalpost.976820037.no%2Fe8277609-d47f-46a5-98f7-3cffb2e69c7d",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-23"
  },
  {
   "id": "einnsyn:jp_01ma3k00azebrsgepqq0pn89j4",
