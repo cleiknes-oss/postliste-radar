@@ -1048,6 +1048,64 @@
   "first_seen": "2026-12-18"
  },
  {
+  "id": "einnsyn:jp_01mam3eg9medd8ndjdfpbwmmd7",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Oversender foreløpig hendelsessrapport - Driftsavbrudd i Kjernen",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Driftsavbrudd i Kjernen",
+  "caseno": "2026/4599",
+  "date": "2026-12-14",
+  "published": "2026-12-24",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4599--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4599--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "einnsyn:jp_01mam3eende5ys9rsxgfvy06en",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Oversender øvelsesrapport - varslingsøvelse",
+  "party": "NORSK NUKLEÆR DEKOMMISJONERING",
+  "case": "Institutt for energiteknikk (IFE) - Rapport fra øvelse Argus",
+  "caseno": "2026/4421",
+  "date": "2026-12-14",
+  "published": "2026-12-24",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4421--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4421--2--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering"
+  ],
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "einnsyn:jp_01mam3ebr9e96am7xnjw37j4dr",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for strålevern og atomsikkerhet",
+  "title": "Kongelig resolusjon fra 4. desember 2026 om konsesjon til Norsk nukleær dekommisjonering for å drive kombinert lager og deponi for radioaktivt avfall (KLDRA) i Himdalen",
+  "party": "",
+  "case": "Offisielt fra statsråd 4. desember 2026 om overføring av konsesjon for KLDRA Himdalen",
+  "caseno": "2026/4436",
+  "date": "2026-12-14",
+  "published": "2026-12-24",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--867668292--4436--2026&jid=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FJournalpost--867668292--2026--4436--1--2026",
+  "matches": [
+   "Norsk nukleær dekommisjonering",
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-25"
+ },
+ {
   "id": "einnsyn:jp_01mafr820gexrt90cgj9tzcc3z",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
