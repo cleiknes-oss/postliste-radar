@@ -1,5 +1,24 @@
 [
  {
+  "id": "einnsyn:jp_01maww994beqgt54zmct5xtsme",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Østfold fylkeskommune",
+  "title": "Innvilget - Gravetillatelse - Fv. 120 - Anleggsavkjørsel - Våler kommune",
+  "party": "Veiservice AS",
+  "case": "Gravetillatelse - Fv. 120 - Våler kommune - GT_20261217_4652",
+  "caseno": "2026/18243",
+  "date": "2026-12-22",
+  "published": "2026-12-27",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F23f379d4-24f7-43a8-b165-32bae40dc278&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fc05cb6bc-2bc1-4781-932a-382062a7971a",
+  "matches": [
+   "Fv. 120"
+  ],
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": "einnsyn:jp_01majjmhzzec9bawyhvpeq6ttk",
   "source_id": "einnsyn_andre",
   "source_label": "Andre offentlige virksomheter (eInnsyn)",
@@ -112,6 +131,84 @@
    "Norsk nukleær dekommisjonering"
   ],
   "first_seen": "2026-12-24"
+ },
+ {
+  "id": "einnsyn:jp_01max0mtdke7rs6qm0d5yr4m49",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Miljødirektoratet",
+  "title": "Oppfølging søknad - Tilskudd - Restaurering av Stormyr, Østmarka",
+  "party": "OSLO KOMMUNE BYMILJØETATEN",
+  "case": "Tilskudd til naturrestaurering 2026 - Restaurering av Stormyr, Østmarka",
+  "caseno": "2026/1749",
+  "date": "2026-12-18",
+  "published": "2026-12-28",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F4b529bd2-0943-4fe5-9c5c-a9ec34a7b0a7&jid=https%3A%2F%2Fprod02.elementscloud.no%2F151cdcd0-778b-4149-ac1f-a84f93ef7001",
+  "matches": [
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "einnsyn:jp_01mawxmjrwenk8tew2dmntbcyr",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Miljødirektoratet",
+  "title": "Forslag til ny representant og vararepresentant i Østmarka nasjonalparkstyre",
+  "party": "OSLO KOMMUNE BYRÅDSAVDELING FOR MILJØ OG SAMFERDSEL",
+  "case": "Valg av representanter / medlemmer til nasjonalpark- og verneområdestyrene 2023–2027 (sak 2023/7797 i Mdir 13-24)",
+  "caseno": "2025/8469",
+  "date": "2026-12-18",
+  "published": "2026-12-27",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F042b064e-be27-47d7-902e-e6ba92276ecc&jid=https%3A%2F%2Fprod02.elementscloud.no%2Fe67198fd-4f7f-44ca-a1ea-153481c769ad",
+  "matches": [
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "einnsyn:jp_01mawwyxgyecvagzdj7hpcsqdj",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Direktoratet for samfunnssikkerhet og beredskap",
+  "title": "##### ####_ - Kompetansekrav for leder av det forebyggende arbeidet",
+  "party": "FOLLO BRANNVESEN IKS",
+  "case": "Follo brannvesen IKS - dispensasjon fra kompetansekrav - leder forebyggende arbeid - ##### ####_",
+  "caseno": "2026/16957",
+  "date": "2026-12-18",
+  "published": "2026-12-27",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod01.elementscloud.no%2F88ef2fcb-465b-4b91-9bb0-febd3e8596fa&jid=https%3A%2F%2Fprod01.elementscloud.no%2Ff874cedf-e554-4838-b8ca-4493e2f7fb64",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "einnsyn:jp_01mawwrwc4edf8qjg0spkzfn23",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Miljødirektoratet",
+  "title": "Kopi av vedtak om tillatelse til håndtering av radioaktivt avfall fra Søve gruver - T2617 - Kopi av brev til Norsk Nukleær dekommisjonering",
+  "party": "DIREKTORATET FOR STRÅLEVERN OG ATOMSIKKERHET",
+  "case": "NORSK NUKLEÆR DEKOMMISJONERING AVD HALDEN STORGATA - 2025-2029",
+  "caseno": "2025/16604",
+  "date": "2026-12-18",
+  "published": "2026-12-27",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fprod02.elementscloud.no%2F9d5e887a-31ad-4567-907f-46ecc8562bd9&jid=https%3A%2F%2Fprod02.elementscloud.no%2F661c06ab-cb9a-438f-89f4-fbd58251aa74",
+  "matches": [
+   "Norsk nukleær dekommisjonering",
+   "radioaktivt avfall"
+  ],
+  "first_seen": "2026-12-28"
  },
  {
   "id": "einnsyn:jp_01majkdr9qevxvsx307ddda3wt",
@@ -1370,6 +1467,64 @@
    "Fv. 120"
   ],
   "first_seen": "2026-12-17"
+ },
+ {
+  "id": "einnsyn:jp_01max14kp6e3zvx4623wcdpq5z",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Oversendelse av klage etter offentleglova - Enebakk kommune - stengt fellesrom - ***** *****",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Offentleglova - Enebakk kommune - stengt fellesrom - ***** ***** - klager ***** ***** *****",
+  "caseno": "2026/56268",
+  "date": "2026-12-11",
+  "published": "2026-12-28",
+  "doctype": "Utgående",
+  "direction": "U",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fc79112b3-319a-4d3e-8da3-8f88859a4f72&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F08ae5f91-ed53-4a8a-9d7d-60f2cc560c34",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "einnsyn:jp_01max0prgtezqtx62b9j8dmmbb",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Ber om avklaring - Nordre Øyeren naturreservat - utfylling - molo - brygge - Enebakk 7/63",
+  "party": "##### ##### ##### ##### ##### ##### ####_",
+  "case": "Nordre Øyeren naturreservat - utfylling - molo - brygge - Enebakk 7/63",
+  "caseno": "2025/8852",
+  "date": "2026-12-11",
+  "published": "2026-12-28",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fdata.einnsyn.no%2Fnoark4%2FSaksmappe--974761319--8852--2025&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F2f850e28-e051-4c1f-8845-c6be4b5d9e15",
+  "matches": [
+   "Enebakk",
+   "Øyeren"
+  ],
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "einnsyn:jp_01mawyc332ey29rn4vwbks7ty8",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Klage på manglende behandling av innsynskrav - Offentleglova - Enebakk - innsynskrav av 190926 vedrørende Skaugveien - klager ##### ####_",
+  "party": "##### ####_",
+  "case": "Offentleglova - Enebakk - innsynskrav av 190926 vedrørende Skaugveien - klager ##### ####_",
+  "caseno": "2026/58363",
+  "date": "2026-12-11",
+  "published": "2026-12-27",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fcb4b2e00-02d8-4c92-a291-ce87cb48a717&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F159ae416-8b06-4576-bce0-88de62cd1ed1",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2026-12-28"
  },
  {
   "id": "einnsyn:jp_01mac0qw1reywtqahx7383ep9t",
