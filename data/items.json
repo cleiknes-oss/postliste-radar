@@ -1,5 +1,24 @@
 [
  {
+  "id": "einnsyn:jp_01mb5kcxnqe6j9sn3r95q61a32",
+  "source_id": "einnsyn_andre",
+  "source_label": "Andre offentlige virksomheter (eInnsyn)",
+  "agency": "Eiendoms- og byfornyelsesetaten",
+  "title": "0230-00063043 - Betalingsoppfordring",
+  "party": "Follo Brannvesen IKS; Økonomiseksjonen",
+  "case": "Ubetalte regninger og faktura - Varsler om purringer og inkasso - 2026",
+  "caseno": "2026/26",
+  "date": "2026-12-28",
+  "published": "2026-12-31",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=http%3A%2F%2Fsaksmappe.874780782.no%2Ff9112ffa-6f66-4c68-a33b-adb3ded24836&jid=http%3A%2F%2Fjournalpost.874780782.no%2F70dac653-83cd-42d4-8457-981d34517800",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2027-01-01"
+ },
+ {
   "id": "einnsyn:jp_01mb4khdgvecv819wt25m901wx",
   "source_id": "akershusfk",
   "source_label": "Akershus fylkeskommune",
@@ -1719,6 +1738,102 @@
    "Østmarka"
   ],
   "first_seen": "2026-12-22"
+ },
+ {
+  "id": "einnsyn:jp_01mb7c4a6te0a8zfgh3mzne8nd",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Oversendelse av saksdokumenter - Matrikkel - Enebakk 108/37 - Svinesveien 169 - oppmåling grensepunkter i vann",
+  "party": "ENEBAKK KOMMUNE",
+  "case": "Matrikkel - Enebakk 108/37 - Svinesveien 169 - oppmåling grensepunkter i vann",
+  "caseno": "2026/57322",
+  "date": "2026-12-17",
+  "published": "2027-01-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fcfa5643f-b0dc-43ff-9e4d-d5682b4a62b8&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F7f72fbc3-cba7-4ff0-8fad-aadd53e635cc",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2027-01-01"
+ },
+ {
+  "id": "einnsyn:jp_01mb7ajcrreh69mx0tktn80x3d",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Ber om kopi av vedtaket - Nordre Øyeren naturreservat - Rælingen - motorferdsel 2027 - 2031 - vedlikehold stasjonshytter - Nordre Øyeren fuglestasjon",
+  "party": "RÆLINGEN KOMMUNE",
+  "case": "Nordre Øyeren naturreservat - Rælingen - motorferdsel 2027 - 2031 - vedlikehold stasjonshytter - Nordre Øyeren fuglestasjon",
+  "caseno": "2026/54060",
+  "date": "2026-12-17",
+  "published": "2027-01-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F20ee38ef-099c-4b32-9dae-e469e97b5638&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fcfa839af-2181-4195-899c-0f841b89b668",
+  "matches": [
+   "Øyeren"
+  ],
+  "first_seen": "2027-01-01"
+ },
+ {
+  "id": "einnsyn:jp_01mb7a6ajye9eax512csa9c3ve",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Oversendelse av tilsynsrapport - Forhåndsvarsel om vedtak - Tilsyn - brann- og redningsvesen - Follo Brannvesen IKS",
+  "party": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+  "case": "Tilsyn - brann- og redningsvesen - Follo Brannvesen IKS",
+  "caseno": "2026/42656",
+  "date": "2026-12-17",
+  "published": "2027-01-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2Fafe52cc2-c5c7-4284-9f32-5d1f4df5827a&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F5cbb95b1-9ac9-49ce-8821-572a81e7c70b",
+  "matches": [
+   "Follo brannvesen"
+  ],
+  "first_seen": "2027-01-01"
+ },
+ {
+  "id": "einnsyn:jp_01mb7a5hjfepbaekcr25d0bds9",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Søknad - Østmarka nasjonalpark - Nordre Follo - omlegging av sti ved Tømmeråsmåsan - DNT Oslo og Omegn",
+  "party": "DNT Oslo og Omegn",
+  "case": "Østmarka nasjonalpark - Nordre Follo - omlegging av sti ved Tømmeråsmåsan - DNT Oslo og Omegn",
+  "caseno": "2026/59361",
+  "date": "2026-12-17",
+  "published": "2027-01-01",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F655e6874-3ddc-4ac2-8c53-a95e514799dc&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F60b667e8-682f-4dd9-b33c-01f5dfa7bb07",
+  "matches": [
+   "Østmarka+nasjonalpark",
+   "Østmarka"
+  ],
+  "first_seen": "2027-01-01"
+ },
+ {
+  "id": "einnsyn:jp_01mb75e3eteggtvkd599zqk5jm",
+  "source_id": "statsforvalteren",
+  "source_label": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "agency": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+  "title": "Klage - kommunehelsetjeneste - behandling - Familiens hus i Enebakk - ***** ***** ***** *****",
+  "party": "####_",
+  "case": "Kommunehelsetjeneste - behandling - Familiens hus i Enebakk - ***** ***** ***** *****",
+  "caseno": "2026/59504",
+  "date": "2026-12-17",
+  "published": "2026-12-31",
+  "doctype": "Inngående",
+  "direction": "I",
+  "url": "https://einnsyn.no/saksmappe?id=https%3A%2F%2Fpublikum.statsforvalteren.no%2F28f12ea1-0f6d-4c70-81ca-9ae1c6c3cdce&jid=https%3A%2F%2Fpublikum.statsforvalteren.no%2F8b1dda54-d634-4ac5-a9cd-6e864edcc6e0",
+  "matches": [
+   "Enebakk"
+  ],
+  "first_seen": "2027-01-01"
  },
  {
   "id": "einnsyn:jp_01mb4fez2jeqrax8j3faymaw42",
